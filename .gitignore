@@ -1,0 +1,40 @@
+# Node / build
+node_modules/
+dist/
+out/
+build/
+.cache/
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Media hasil render (jangan di-commit)
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.wav
+*.mp3
+*.png
+*.jpg
+*.jpeg
+*.webp
+!docs/**/*.png
+
+# Remotion / artefak produksi
+*.bundle/
+remotion-cache/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
+
+# Lain-lain
+.env
+*.tmp
