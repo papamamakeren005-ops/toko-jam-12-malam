@@ -93,7 +93,7 @@ backstory di luar naskah dan keputusan yang tercatat di `CONCEPT.md` bagian 6.
   jelas satu orang (bentuk wajah, hidung, garis rahang sama). Bedanya
   hanya usia, uban di pelipis, postur, dan pakaian. Penonton harus bisa
   berkata "itu Arman" di kedua versi tanpa diberi tahu.
-- **Suara:** ArdiNeural, rate -5%, pitch -2Hz — sedikit lebih muda dan
+- **Suara:** ArdiNeural, rate +0%, pitch +1Hz — sedikit lebih muda dan
   lebih tegang daripada Arman kini (lihat bagian Suara).
 
 ## 3. LARAS — Putri Arman
@@ -137,7 +137,7 @@ backstory di luar naskah dan keputusan yang tercatat di `CONCEPT.md` bagian 6.
 - **Ciri khas / prop:** **Piala lomba pidato masa kecil** (003, 007) dan
   laptop. Piala tidak pernah jauh dari mejanya.
 - **Benda ajaibnya:** Kotak kaca berisi cahaya keemasan (006).
-- **Suara:** ArdiNeural, rate +10%, pitch +8Hz — paling muda dan
+- **Suara:** ArdiNeural, rate +18%, pitch +14Hz — paling muda dan
   paling cepat di antara tokoh pria (lihat bagian Suara).
 
 ## 5. MAYA — "Kata Maaf yang Tertinggal" (Episode 2)
@@ -180,7 +180,7 @@ backstory di luar naskah dan keputusan yang tercatat di `CONCEPT.md` bagian 6.
   sendirian.
 - **Benda ajaibnya:** Botol kaca berisi gambar-gambar kecil yang
   bergerak (013).
-- **Suara:** ArdiNeural, rate +0%, pitch +3Hz — hangat dan sedikit
+- **Suara:** ArdiNeural, rate +8%, pitch +6Hz — hangat dan sedikit
   ragu (lihat bagian Suara).
 
 ## 7. DAMAR — "Suara yang Tidak Bisa Dibeli" (Episode 4)
@@ -301,11 +301,11 @@ uji dengar, bukan sekarang.
 | Tokoh | Suara dasar | Rate | Pitch | Catatan |
 | --- | --- | --- | --- | --- |
 | Arman kini | ArdiNeural | -10% | -5Hz | Tenang, pelan, berwibawa |
-| Arman muda | ArdiNeural | -5% | -2Hz | Lebih tegang dari Arman kini |
+| Arman muda | ArdiNeural | +0% | +1Hz | Lebih tegang dari Arman kini |
 | Laras | GadisNeural | +0% | +0Hz | Jelas, hangat, terkendali |
-| Fajar | ArdiNeural | +10% | +8Hz | Paling muda dan cepat (pria) |
+| Fajar | ArdiNeural | +18% | +14Hz | Paling muda dan cepat (pria) |
 | Maya | GadisNeural | -5% | -5Hz | Paling tertahan (perempuan) |
-| Bimo | ArdiNeural | +0% | +3Hz | Hangat, sedikit ragu |
+| Bimo | ArdiNeural | +8% | +6Hz | Hangat, sedikit ragu |
 | Damar | ArdiNeural | -15% | -10Hz | Paling lambat dan berat (pria) |
 | Rani | GadisNeural | +5% | +5Hz | Paling muda dan lembut (perempuan) |
 | Pemilik Lama | ArdiNeural | -20% | -15Hz | Paling lambat dan rendah |
