@@ -61,7 +61,7 @@ Repo ini adalah **kerangka konsep dan produksi**, bukan kode. Alur kerjanya:
 
 - **Portrait native 9:16.** Jangan pernah membuat komposisi landscape lalu memotongnya (crop) menjadi vertikal.
 - **Tokoh utuh.** Kepala, tangan, kaki, dan benda cerita harus terlihat penuh di dalam safe-frame.
-- **Drama, bukan explainer.** Ambil sistem visualnya (paper-cut berlapis), bukan gaya penceritaan explainer 25–30 detik. Ini drama 35 menit: tempo lambat, shot bervariasi, emosi lewat bahasa tubuh.
+- **Drama, bukan explainer.** Ambil sistem visualnya (paper-cut berlapis), bukan gaya penceritaan explainer 25–30 detik. Ini drama 29:54 (estimasi naskah): tempo lambat, shot bervariasi, emosi lewat bahasa tubuh.
 - **Satu frame vertikal untuk dialog.** Adegan dialog memakai medium shot, close-up, dan over-the-shoulder — bukan wide shot terus-menerus, karena wajah akan terlalu kecil di layar ponsel.
 
 ## Struktur folder
