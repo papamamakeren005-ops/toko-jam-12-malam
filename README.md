@@ -4,6 +4,12 @@ Drama fantasi paper-cut sinematik vertikal — **TOKO YANG HANYA BUKA JAM 12 MAL
 
 Sebuah toko misterius yang hanya buka di tengah malam. Penjaga toko tua, pelanggan muda, dan dua karakter — Arman dan Laras — dalam sebuah drama fantasi berdurasi sekitar **35 menit**, divisualkan sebagai diorama paper-cut berlapis yang sinematik, khusus untuk layar ponsel.
 
+<img src="docs/img/hero.jpg" width="360" alt="Toko yang hanya buka jam 12 malam — gambar konsep">
+
+<img src="docs/img/demo.gif" width="270" alt="Cuplikan demo: slow push-in ke toko di tengah malam">
+
+*Cuplikan demo 6 detik: slow push-in ke toko, lampion berkedip, hujan sebagai lapisan terpisah.*
+
 ## Format
 
 | Item | Nilai |
@@ -28,6 +34,10 @@ Sebuah toko misterius yang hanya buka di tengah malam. Penjaga toko tua, pelangg
 | `examples/prompts.md` | Contoh prompt untuk membangkitkan adegan dan gambar konsep |
 | `examples/scene-01-gang-tengah-malam.md` | Shot list adegan pembuka (Adegan 1) |
 | `LICENSE` | MIT (2026, Deva) |
+
+![Delapan backdrop cerita](docs/img/backdrops.jpg)
+
+*Delapan backdrop: gang tengah malam, interior toko, meja penjaga, rak benda ajaib, pintu lampion, jalan hujan, ruang belakang, fajar.*
 
 ## Cara memakai
 
@@ -55,7 +65,11 @@ toko-jam-12-malam/
 ├── LICENSE
 ├── .gitignore
 ├── docs/
-│   └── VISUAL-GUIDE.md
+│   ├── VISUAL-GUIDE.md
+│   └── img/
+│       ├── hero.jpg
+│       ├── demo.gif
+│       └── backdrops.jpg
 ├── skills/
 │   ├── papercut-drama/SKILL.md      # router — skill mana yang dipakai
 │   ├── papercut-setup/SKILL.md
