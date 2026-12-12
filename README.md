@@ -2,7 +2,13 @@
 
 Drama fantasi paper-cut sinematik vertikal — **TOKO YANG HANYA BUKA JAM 12 MALAM**.
 
-Sebuah toko misterius yang hanya buka di tengah malam. Penjaga toko tua, pelanggan muda, dan dua karakter — Arman dan Laras — dalam sebuah drama fantasi berdurasi sekitar **35 menit**, divisualkan sebagai diorama paper-cut berlapis yang sinematik, khusus untuk layar ponsel.
+Sebuah toko misterius yang hanya buka di tengah malam. Lima pelanggan
+datang, masing-masing kehilangan sesuatu yang bukan benda — keberanian,
+kata maaf, mimpi, suara orang yang dicinta, dan nama sendiri. Di balik
+meja kasir, penjaga toko ternyata **Arman**, ayah Laras, yang dulu
+menyerahkan ingatannya tentang putrinya sendiri. Serial mini 6 episode,
+**29:54**, divisualkan sebagai diorama paper-cut berlapis yang sinematik,
+khusus untuk layar ponsel.
 
 <img src="docs/img/hero.jpg" width="360" alt="Toko yang hanya buka jam 12 malam — gambar konsep">
 
@@ -17,17 +23,19 @@ Sebuah toko misterius yang hanya buka di tengah malam. Penjaga toko tua, pelangg
 | Orientasi | Portrait native 9:16 |
 | Resolusi | 1080 × 1920 px |
 | Frame rate | 30 fps |
-| Durasi | ± 35 menit (drama, bukan explainer) |
+| Durasi | 29:54 (estimasi naskah: Prolog 01:53, Ep 1–5 ±3–4 menit, Ep 6 08:19, Epilog 02:49) |
 | Gaya visual | Vertical Cinematic Paper-Cut Fantasy Drama |
 | Teknik | Digital Layered Cut-Paper Collage, 2D Cut-Out Animation |
-| Suara | Narasi + dialog Bahasa Indonesia (TBD) |
-| Naskah | **TBD — belum diterima** |
+| Suara | Dialog multi-karakter Bahasa Indonesia (edge-tts: ArdiNeural + GadisNeural dengan variasi rate/pitch per tokoh; V.O. hanya di Epilog) |
+| Naskah | **Diterima 12 Des 2026** — 32 adegan, 6 episode (lihat `CONCEPT.md` bagian 6) |
 
 ## What is in the box
 
 | Bagian | Isi |
 | --- | --- |
-| `CONCEPT.md` | Master prompt visual lengkap, konsep 4 adegan, sistem safe-frame, prinsip adaptasi |
+| `CONCEPT.md` | Master prompt visual lengkap, konsep 4 adegan, sistem safe-frame, prinsip adaptasi, struktur naskah + keputusan produksi |
+| `docs/CHARACTER-BIBLE.md` | Bible karakter: 9 tokoh utama + pendukung, warna tetap, ciri khas, dan casting suara edge-tts |
+| `docs/img/lineup.jpg` | Gambar lineup 9 tokoh utama (portrait 9:16) |
 | `docs/VISUAL-GUIDE.md` | Panduan gaya visual: palet, lapisan kertas, pencahayaan, komposisi vertikal |
 | `skills/` | 9 skill kerja drama paper-cut (router, setup, strategy, hook, script, storyboard, voice, build, qa) |
 | `library/papercut/CATALOG.md` | Katalog gerakan kamera, transisi, backdrop, props, dan film-look |
@@ -47,7 +55,7 @@ Repo ini adalah **kerangka konsep dan produksi**, bukan kode. Alur kerjanya:
 2. **Baca `docs/VISUAL-GUIDE.md`** — patuhi palet, lapisan, dan aturan komposisi.
 3. **Ikuti skill di `skills/`** secara berurutan: `papercut-drama` (router) → `papercut-strategy` → `papercut-hook` → `papercut-script` → `papercut-storyboard` → `papercut-voice` → `papercut-build` → `papercut-qa`.
 4. **Cek katalog** di `library/papercut/CATALOG.md` setiap kali memilih gerakan kamera, backdrop, atau props — katalog ini yang menjaga konsistensi visual antar adegan.
-5. **Naskah lengkap masih TBD.** Sampai naskah diterima, jangan mengarang plot, dialog, atau backstory di luar 4 konsep adegan yang tercatat di `CONCEPT.md`.
+5. **Naskah sudah diterima.** Struktur, tokoh, dan benda ajaib tercatat di `CONCEPT.md` bagian 6 dan bible karakter di `docs/CHARACTER-BIBLE.md`. Jangan mengarang plot, dialog, atau backstory di luar naskah. Perhatian: papan nama toko di visual tertulis "TOKO YANG HANYA BUKA JAM 12 MALAM" (koreksi atas "TOKO YANG HILANG" di naskah), dan pelanggan Prolog adalah Arman muda.
 
 ## Prinsip yang tidak boleh dilanggar
 
@@ -66,10 +74,12 @@ toko-jam-12-malam/
 ├── .gitignore
 ├── docs/
 │   ├── VISUAL-GUIDE.md
+│   ├── CHARACTER-BIBLE.md
 │   └── img/
 │       ├── hero.jpg
 │       ├── demo.gif
-│       └── backdrops.jpg
+│       ├── backdrops.jpg
+│       └── lineup.jpg
 ├── skills/
 │   ├── papercut-drama/SKILL.md      # router — skill mana yang dipakai
 │   ├── papercut-setup/SKILL.md
@@ -91,10 +101,11 @@ toko-jam-12-malam/
 ## Roadmap
 
 - [x] Kerangka repo: konsep, skill, katalog, panduan visual
-- [ ] Naskah lengkap (TBD — menunggu Deva)
-- [ ] Bible karakter (penjaga toko, pelanggan muda, Arman, Laras)
+- [x] Naskah lengkap (diterima 12 Des 2026 — 32 adegan, 6 episode, 29:54)
+- [x] Bible karakter (9 tokoh utama + pendukung, casting suara)
+- [ ] Uji dengar suara tiap tokoh (3 baris pertama sebelum produksi penuh)
 - [ ] Storyboard per adegan
-- [ ] Desain suara dan narasi
+- [ ] Desain suara dan narasi (casting ditetapkan; uji dengar menyusul)
 - [ ] Library Remotion (menyusul bila dibutuhkan untuk produksi)
 - [ ] Produksi per adegan + QA
 - [ ] Finalisasi dan verifikasi

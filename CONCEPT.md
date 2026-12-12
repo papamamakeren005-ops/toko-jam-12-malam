@@ -61,7 +61,11 @@ Landscape video, komposisi 16:9, karakter terpotong, kepala terpotong, kaki terp
 
 ## 2. Konsep Adegan
 
-Naskah lengkap masih **TBD**. Empat konsep adegan di bawah ini adalah satu-satunya materi cerita yang sudah ditetapkan. Jangan mengarang plot, dialog, atau backstory di luar yang tertulis di sini.
+Naskah lengkap sudah **diterima 12 Desember 2026** (32 adegan, 6 episode,
+estimasi 29:54 — lihat bagian 6). Empat konsep adegan di bawah ini tetap
+berlaku sebagai acuan visual; isinya kini dilengkapi naskah. Jangan
+mengarang plot, dialog, atau backstory di luar naskah dan keputusan di
+bagian 6.
 
 ### Adegan 1 — Gang tengah malam
 
@@ -101,8 +105,12 @@ Setiap adegan memiliki area aman yang harus dipatuhi agar tidak ada objek yang t
 ## 4. Prinsip Adaptasi
 
 - **Ambil sistem visualnya, bukan gaya penceritaannya.** Yang dipakai dari tradisi paper-cut adalah: lapisan kertas berlapis, parallax 2.5D, pencahayaan hangat, dan komposisi vertikal.
-- **Bukan explainer 25–30 detik.** Proyek aslinya dirancang untuk video explainer pendek dengan karakter sederhana dan narasi voice-over. Proyek ini adalah **drama ± 35 menit**: tempo lambat, shot bervariasi per dialog, emosi lewat bahasa tubuh, dan kontinuitas karakter yang ketat.
-- **Tokoh yang sudah disebut:** penjaga toko (tua), pelanggan muda, Arman, Laras. Penampilan dan peran mereka mengikuti naskah (TBD). Jangan menambah tokoh, nama, atau jalan cerita sebelum naskah diterima.
+- **Bukan explainer 25–30 detik.** Proyek aslinya dirancang untuk video explainer pendek dengan karakter sederhana dan narasi voice-over. Proyek ini adalah **drama 29:54 (estimasi naskah)**: tempo lambat, shot bervariasi per dialog, emosi lewat bahasa tubuh, dan kontinuitas karakter yang ketat.
+- **Tokoh:** penjaga toko (Arman — dua versi: muda akhir 40-an dan kini),
+  5 pelanggan antologi (Fajar, Maya, Bimo, Damar, Rani), Laras, Pemilik
+  Lama, dan tokoh pendukung. Penampilan dan peran mereka ditetapkan di
+  `docs/CHARACTER-BIBLE.md`. Jangan menambah tokoh, nama, atau jalan
+  cerita di luar naskah.
 
 ## 5. Status
 
@@ -111,6 +119,56 @@ Setiap adegan memiliki area aman yang harus dipatuhi agar tidak ada objek yang t
 | Master prompt visual | Ditetapkan (bagian 1 di atas) |
 | Konsep 4 adegan | Ditetapkan (bagian 2 di atas) |
 | Sistem safe-frame | Ditetapkan (bagian 3 di atas) |
-| Naskah lengkap | **TBD** |
-| Bible karakter | TBD (setelah naskah) |
-| Desain suara / narasi | TBD |
+| Naskah lengkap | **Diterima 12 Des 2026** (32 adegan, 6 episode, 29:54 — bagian 6) |
+| Bible karakter | **Selesai** (`docs/CHARACTER-BIBLE.md` + `docs/img/lineup.jpg`) |
+| Desain suara / narasi | Casting ditetapkan (2 suara edge-tts + variasi rate/pitch — lihat bible); uji dengar menyusul |
+
+## 6. Naskah dan keputusan produksi
+
+Naskah diterima 12 Desember 2026:
+`TOKO_YANG_HANYA_BUKA_JAM_12_MALAM_NASKAH_ADEGAN.txt` (1.140 baris,
+6.599 kata, 44.344 byte). Serial mini 6 episode, 32 adegan, total
+estimasi **29:54** (tempo drama ±120 kata/menit + jeda visual).
+
+| Bagian | Adegan | Durasi |
+| --- | --- | --- |
+| Prolog | 001–002 | 01:53 |
+| Episode 1 — Keberanian yang Tertinggal (Fajar) | 003–007 | 03:52 |
+| Episode 2 — Kata Maaf yang Tertinggal (Maya) | 008–011 | 03:11 |
+| Episode 3 — Mimpi yang Ditinggalkan (Bimo) | 012–015 | 03:02 |
+| Episode 4 — Suara yang Tidak Bisa Dibeli (Damar) | 016–019 | 03:28 |
+| Episode 5 — Nama yang Terlupakan (Rani) | 020–023 | 03:20 |
+| Episode 6 — Harga Sebuah Kepulangan (Arman & Laras) | 024–030 | 08:19 |
+| Epilog | 031–032 | 02:49 |
+
+### Keputusan yang sudah ditetapkan (jangan diubah tanpa Deva)
+
+- **Judul dan papan nama toko: "Toko yang Hanya Buka Jam 12 Malam".**
+  Di naskah tertulis "TOKO YANG HILANG" — itu salah tulis Deva; di
+  visual papan nama tertulis judul GitHub ini. Subtitle papan tetap:
+  "Buka pukul 00.00. Tutup ketika yang hilang telah ditemukan."
+- **Pelanggan Prolog (Adegan 001) adalah Arman muda** (akhir 40-an)
+  saat pertama datang ke toko bertahun-tahun lalu. Bukti: surat kusut
+  di tangannya = surat Laras (027), usia cocok, pola kedatangan tengah
+  malam sama. Penjaga toko di Prolog adalah **Pemilik Lama**, tokoh
+  berbeda. Konsekuensi: Prolog menjadi bingkai cerita (dibuka saat
+  Arman kehilangan ingatan, ditutup saat ia mendapatkannya kembali);
+  butuh dua versi Arman (muda lelah + penjaga kini).
+- **Pengungkapan Episode 6:** penjaga toko adalah Arman, ayah Laras,
+  yang menyerahkan ingatannya tentang putrinya ke Pemilik Lama. Laras
+  (~30 tahun) pulang, mereka berdamai, toko memudar.
+- **Dialog-driven, bukan narasi:** 214 baris dialog; narasi V.O. hanya
+  di Epilog (031–032). Produksi butuh banyak suara karakter berbeda,
+  bukan satu narator — casting suara di `docs/CHARACTER-BIBLE.md`.
+- **Lokasi:** 12 dari 32 adegan adalah INT. TOKO (set utama); gang
+  kecil 5 adegan; sisanya rumah masing-masing pelanggan, kantor, dan
+  satu kafe.
+- **Benda ajaib (harus konsisten di semua episode):** kotak kaca cahaya
+  emas (keberanian Fajar), amplop putih (kata maaf Maya), botol kaca
+  gambar bergerak (mimpi Bimo), kotak musik (izin berduka Damar),
+  cermin kecil (diri sendiri Rani) — ditambah kotak cahaya putih
+  (keberanian pulang Laras). Kelimanya terlihat bersamaan di rak pada
+  Adegan 029.
+- **Episode 6 (08:19)** dibuat utuh sebagai finale, adegan demi adegan,
+  bukan dipecah — supaya lengkung emosinya tidak putus. Estimasi kerja
+  mesin ±10–12 jam (rentang 8–16 jam, dihitung dari data Frekuensi).

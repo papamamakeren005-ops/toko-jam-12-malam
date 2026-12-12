@@ -50,10 +50,12 @@ Backdrop dideskripsikan di sini; pembuatan visualnya mengikuti `docs/VISUAL-GUID
 | Lampion | Sumber cahaya kuning utama; selalu menyala; digantung di etalase, meja, dan sudut toko |
 | Rak tinggi | Struktur kayu berlapis; mengisi sisi kiri dan kanan interior; tidak boleh terlihat seperti tembok datar |
 | Meja penjaga | Meja kayu tengah; penjaga toko selalu berada di belakangnya saat di interior |
-| Benda ajaib | Benda yang mendapat pencahayaan khusus (sorot hangat terpisah); bentuknya mengikuti naskah (TBD); tidak boleh terlihat seperti barang biasa |
+| Benda ajaib | Benda yang mendapat pencahayaan khusus (sorot hangat terpisah); bentuknya ditetapkan di bible: kotak kaca cahaya emas (Fajar), amplop putih (Maya), botol kaca gambar bergerak (Bimo), kotak musik (Damar), cermin kecil (Rani), kotak cahaya putih (Laras). Tidak boleh terlihat seperti barang biasa; kelimanya terlihat bersamaan di rak pada Adegan 029 |
+| Buku besar toko | Kulit cokelat tua, halaman tebal; berisi lima nama pelanggan dan di halaman terakhir "BARANG YANG HILANG: NAMA PEMILIK TOKO." — lalu Arman menulis "NAMA: ARMAN." (029). Selalu di meja kasir |
+| Jam dinding toko | Jarum berhenti tepat di angka dua belas (002, 023); bergerak melewatinya untuk pertama kali di 023. Jam hanya bergerak saat cerita mengizinkan |
 | Hujan | Lapisan efek terpisah di Adegan 1; bergerak dengan kecepatan konstan; tidak menutupi wajah atau lampu kuning |
-| Papan nama toko | Papan kayu di atas pintu; teks harus terbaca penuh (bila ada teks, periksa keterbacaannya di layar ponsel) |
-| Tas / bawaan pelanggan | Milik pelanggan muda; konsisten di semua adegan saat ia membawanya |
+| Papan nama toko | Papan kayu di atas pintu; teks: "TOKO YANG HANYA BUKA JAM 12 MALAM" dengan subtitle "Buka pukul 00.00. Tutup ketika yang hilang telah ditemukan." Teks harus terbaca penuh — periksa keterbacaannya di layar ponsel |
+| Tas / bawaan pelanggan | Bawaan tetap tiap tokoh (lihat bible): surat kusut (Arman muda), foto lama (Laras), piala + laptop (Fajar), telepon + foto (Maya), buku gambar + pensil (Bimo), telepon tua + foto istri (Damar), buku catatan (Rani). Konsisten di semua adegan saat tokoh membawanya |
 | Cangkir / benda di meja | Benda kecil di meja penjaga; dipakai untuk aksi kecil (misalnya penjaga menggeser cangkir saat berpikir) |
 
 ## 5. Film-look

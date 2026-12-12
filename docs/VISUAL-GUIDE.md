@@ -42,11 +42,13 @@ Panduan gaya visual proyek. Semua gambar konsep, storyboard, dan hasil build har
 ## 5. Karakter
 
 - **Siluet dan wajah konsisten** di semua adegan. Satu tokoh selalu bisa dikenali dari siluetnya saja.
-- **Penjaga toko (tua):** sosok tenang di belakang meja; gerakannya pelan dan hemat.
-- **Pelanggan muda:** gerakannya lebih cepat dan ragu-ragu; kontras dengan penjaga toko.
-- **Arman dan Laras:** tampil bersama di ending; komposisi dua karakter dalam satu frame vertikal, cahaya hangat di belakang.
+- **Arman kini (penjaga toko):** sosok tenang di belakang meja; gerakannya pelan dan hemat; rompi cokelat tua, buku besar selalu di dekatnya.
+- **Arman muda:** versi akhir 40-an yang lelah — jaket gelap basah, selalu menggenggam surat kusut; tanpa rompi penjaga.
+- **Pemilik Lama:** lebih tua, lebih pendek, sedikit bungkuk, jas gelap rapi; hanya di Prolog dan flashback 027. Jangan sampai tertukar dengan Arman kini.
+- **Lima pelanggan** (Fajar, Maya, Bimo, Damar, Rani): masing-masing satu episode; gerakannya lebih cepat dan ragu-ragu dibanding penjaga toko; masing-masing punya benda bawaan tetap (lihat bible).
+- **Laras:** mantel merah bata + foto lama; tampil bersama Arman di ending; komposisi dua karakter dalam satu frame vertikal, cahaya hangat di belakang.
 - **Emosi lewat bahasa tubuh:** menunduk, menoleh, mengulurkan tangan — bukan lewat ekspresi yang dilebih-lebihkan.
-- **Detail penampilan lengkap** (pakaian, warna, ciri khas) ditetapkan di bible karakter setelah naskah diterima — jangan mengarang sebelum itu.
+- **Detail penampilan lengkap** (pakaian, warna, ciri khas, suara) ditetapkan di `docs/CHARACTER-BIBLE.md` — gambar lineup: `docs/img/lineup.jpg`.
 
 ## 6. Hal yang dilarang
 
